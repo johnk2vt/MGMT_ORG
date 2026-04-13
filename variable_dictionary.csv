@@ -1,0 +1,55 @@
+variable,definition,category
+ticker,Firm ticker used as the primary join key.,identifier
+year,Analysis year. Panel includes 2020 and 2021 rows.,panel_time
+sector,Company sector classification from yfinance metadata.,control
+industry,Company industry classification from yfinance metadata.,control
+market_cap,Market capitalization from shortlist construction output.,control
+log_market_cap,Natural log of market capitalization.,control
+segment_years_present,Count of years with detected segment disclosure in 2017-2021.,control
+pre_shock_stock_volatility,Annualized stock return volatility over 2017-2019.,control
+pre_revenue_growth_trend,Average yearly revenue growth over pre-shock years.,control
+pre_leverage,Average liabilities-to-assets ratio in 2017-2019.,control
+pre_sga_to_revenue,Average SG&A to revenue ratio in 2017-2019.,efficiency_component
+pre_cogs_to_revenue,Average COGS to revenue ratio in 2017-2019.,efficiency_component
+pre_operating_margin,Average operating income to revenue ratio in 2017-2019.,efficiency_component
+pre_asset_turnover,Average revenue to total assets ratio in 2017-2019.,efficiency_component
+efficiency_orientation_score,"Composite pre-shock proxy averaging standardized efficiency-related accounting components across 2017-2019. Higher values indicate stronger efficiency orientation relative to this sample, not a validated latent construct.",independent_variable
+efficiency_orientation_score_pca,"First principal component of the 4 z-scored efficiency components, fitted on complete-case firms only. Used as a robustness check for the unweighted average; sign-oriented so that higher values indicate greater efficiency.",robustness_variable
+pre_segment_density,Average density of segment structure language per 10k words in pre-shock 10-Ks.,metric_integration_component
+pre_alignment_density,Average density of enterprise alignment language per 10k words in pre-shock 10-Ks.,metric_integration_component
+pre_shared_metrics_density,Average density of shared KPI and metrics language per 10k words in pre-shock 10-Ks.,metric_integration_component
+pre_evaluation_density,Average density of evaluation language per 10k words in pre-shock 10-Ks.,metric_integration_component
+metric_integration_score_v1,"Composite pre-shock filing-text proxy averaging standardized disclosure-based integration components from 2017-2019 10-Ks. Higher values indicate stronger integration language relative to this sample, not direct observation of internal systems.",independent_variable
+efficiency_x_metric_integration,Interaction between pre-shock efficiency orientation and metric integration.,interaction
+efficiency_pca_x_metric_integration,Interaction between the PCA-based efficiency score and metric integration score v1.,interaction
+crash_return_2020,Return from 2020-02-19 price to the stock's 2020 trough price.,stock_outcome
+drawdown_pre_covid_peak_to_2020_trough,Pre-COVID peak to 2020 trough drawdown.,stock_outcome
+realized_volatility_2020,Annualized volatility of daily returns during calendar year 2020.,stock_outcome
+recovery_days_to_pre_shock_level,Calendar days from the 2020 trough to the first close above the 2020-02-19 price.,stock_outcome
+recovery_achieved_by_2021_end,Indicator for recovering to the pre-shock level by 2021-12-31.,stock_outcome
+revenue_growth_yoy,Year-over-year revenue growth for the panel year.,accounting_outcome
+operating_income_change_yoy,Year-over-year operating income growth for the panel year.,accounting_outcome
+operating_margin_change_yoy,Year-over-year change in operating margin for the panel year.,accounting_outcome
+revenue_stability_proxy,"Negative absolute revenue growth, where higher values imply more stability.",derived_outcome
+operating_margin_recovery_proxy,Alias for operating margin change used as a recovery proxy.,derived_outcome
+revenue_level_recovery_vs_2019,"Panel-year revenue scaled relative to the firm's 2017-2019 average revenue, minus one.",derived_outcome
+operating_income_level_recovery_vs_2019,"Panel-year operating income scaled relative to the firm's 2017-2019 average operating income, minus one.",derived_outcome
+shock_revenue_growth_2020,2020 year-over-year revenue growth used as an operating shock outcome.,operational_resilience_outcome
+shock_operating_income_change_2020,2020 year-over-year operating income change used as an operating shock outcome.,operational_resilience_outcome
+shock_operating_margin_change_2020,2020 year-over-year change in operating margin used as an operating shock outcome.,operational_resilience_outcome
+recovery_revenue_growth_2021,2021 year-over-year revenue growth used as an operating recovery outcome.,operational_resilience_outcome
+recovery_operating_income_change_2021,2021 year-over-year operating income change used as an operating recovery outcome.,operational_resilience_outcome
+recovery_operating_margin_change_2021,2021 year-over-year change in operating margin used as an operating recovery outcome.,operational_resilience_outcome
+revenue_level_change_2020_vs_2019,"2020 revenue relative to the firm's 2017-2019 average revenue, minus one.",operational_resilience_outcome
+revenue_level_change_2021_vs_2019,"2021 revenue relative to the firm's 2017-2019 average revenue, minus one.",operational_resilience_outcome
+operating_income_level_change_2020_vs_2019,"2020 operating income relative to the firm's 2017-2019 average operating income, minus one.",operational_resilience_outcome
+operating_income_level_change_2021_vs_2019,"2021 operating income relative to the firm's 2017-2019 average operating income, minus one.",operational_resilience_outcome
+revenue_recovery_delta_2021_minus_2020,Improvement in revenue growth from 2020 to 2021.,operational_resilience_outcome
+operating_margin_recovery_delta_2021_minus_2020,Improvement in operating margin change from 2020 to 2021.,operational_resilience_outcome
+operating_income_recovery_delta_2021_minus_2020,Improvement in operating income change from 2020 to 2021.,operational_resilience_outcome
+revenue_recovered_to_pre_shock_by_2021,Indicator that 2021 revenue reached or exceeded the firm's 2017-2019 average level.,operational_resilience_outcome
+operating_income_recovered_to_pre_shock_by_2021,Indicator that 2021 operating income reached or exceeded the firm's 2017-2019 average level.,operational_resilience_outcome
+has_classification,Indicator that sector and industry metadata are present.,provenance_flag
+has_pre_financials,Indicator that at least two pre-shock financial years were available.,provenance_flag
+has_metric_integration_v1,Indicator that a metric integration score was computed.,provenance_flag
+has_stock_outcomes,Indicator that stock-based shock outcomes were computed.,provenance_flag

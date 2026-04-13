@@ -1,0 +1,5 @@
+test_num,construct,outcome_label,expected_sign,beta,robust_se_hc1,p_value,n_obs,direction_correct,note
+1,EOS,CV of Operating Margin (2015-2019),negative,-0.0923,0.1064,0.3852,95,True,High-EOS firms should show more stable operating margins pre-shock.
+2,EOS,CV of Revenue Growth (2015-2019),negative,-0.3577,0.2181,0.1011,104,True,High-EOS firms should show more predictable revenue trajectories pre-shock.
+3,MIS,CV of Quarterly Revenue (Q1-Q3 2019),negative,-0.0275,0.0198,0.1631,116,True,High-MIS firms should show less within-year quarterly revenue volatility.
+4,MIS,CV of Quarterly Operating Margin (Q1-Q3 2019),negative,-0.0704,0.0676,0.2979,98,True,High-MIS firms can reallocate costs across units — more stable within-year profitability.

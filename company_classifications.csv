@@ -1,0 +1,126 @@
+ticker,sector,industry
+A,Healthcare,Diagnostics & Research
+AAPL,Technology,Consumer Electronics
+ACGL,Financial Services,Insurance - Diversified
+ADSK,Technology,Software - Application
+AEE,Utilities,Utilities - Regulated Electric
+AFL,Financial Services,Insurance - Life
+ALNY,Healthcare,Biotechnology
+AMAT,Technology,Semiconductor Equipment & Materials
+AMD,Technology,Semiconductors
+AME,Industrials,Specialty Industrial Machinery
+AMT,Real Estate,REIT - Specialty
+AON,Financial Services,Insurance Brokers
+APD,Basic Materials,Specialty Chemicals
+ARES,Financial Services,Asset Management
+ATO,Utilities,Utilities - Regulated Gas
+AXON,Industrials,Aerospace & Defense
+AZO,Consumer Cyclical,Auto Parts
+BKNG,Consumer Cyclical,Travel Services
+BRK-B,Financial Services,Insurance - Diversified
+BX,Financial Services,Asset Management
+CAH,Healthcare,Medical Distribution
+CBRE,Real Estate,Real Estate Services
+CCI,Real Estate,REIT - Specialty
+CCL,Consumer Cyclical,Travel Services
+CMI,Industrials,Specialty Industrial Machinery
+COHR,Technology,Scientific & Technical Instruments
+COST,Consumer Defensive,Discount Stores
+CPRT,Industrials,Specialty Business Services
+CTAS,Industrials,Specialty Business Services
+CUK,Consumer Cyclical,Travel Services
+D,Utilities,Utilities - Regulated Electric
+DAL,Industrials,Airlines
+DE,Industrials,Farm & Heavy Construction Machinery
+DG,Consumer Defensive,Discount Stores
+DHI,Consumer Cyclical,Residential Construction
+DOV,Industrials,Specialty Industrial Machinery
+ELV,Healthcare,Healthcare Plans
+EME,Industrials,Engineering & Construction
+EMR,Industrials,Specialty Industrial Machinery
+ET,Energy,Oil & Gas Midstream
+ETN,Industrials,Specialty Industrial Machinery
+EXC,Utilities,Utilities - Regulated Electric
+EXR,Real Estate,REIT - Industrial
+FCX,Basic Materials,Copper
+FDX,Industrials,Integrated Freight & Logistics
+FE,Utilities,Utilities - Regulated Electric
+FICO,Technology,Software - Application
+FIX,Industrials,Engineering & Construction
+FTAI,Industrials,Rental & Leasing Services
+FTNT,Technology,Software - Infrastructure
+GM,Consumer Cyclical,Auto Manufacturers
+GRMN,Technology,Scientific & Technical Instruments
+GWW,Industrials,Industrial Distribution
+HEI,Industrials,Aerospace & Defense
+HIG,Financial Services,Insurance - Diversified
+HLT,Consumer Cyclical,Lodging
+HWM,Industrials,Aerospace & Defense
+IDXX,Healthcare,Diagnostics & Research
+IMO,Energy,Oil & Gas Integrated
+INSM,Healthcare,Biotechnology
+IQV,Healthcare,Diagnostics & Research
+ITW,Industrials,Specialty Industrial Machinery
+JCI,Industrials,Building Products & Equipment
+KEYS,Technology,Scientific & Technical Instruments
+KHC,Consumer Defensive,Packaged Foods
+KKR,Financial Services,Asset Management
+KLAC,Technology,Semiconductor Equipment & Materials
+KMB,Consumer Defensive,Household & Personal Products
+KMI,Energy,Oil & Gas Midstream
+LITE,Technology,Communication Equipment
+LOW,Consumer Cyclical,Home Improvement Retail
+LRCX,Technology,Semiconductor Equipment & Materials
+LVS,Consumer Cyclical,Resorts & Casinos
+LYV,Communication Services,Entertainment
+MCD,Consumer Cyclical,Restaurants
+MCK,Healthcare,Medical Distribution
+MDLZ,Consumer Defensive,Confectioners
+MDT,Healthcare,Medical Devices
+MLM,Basic Materials,Building Materials
+MNST,Consumer Defensive,Beverages - Non-Alcoholic
+MO,Consumer Defensive,Tobacco
+MPLX,Energy,Oil & Gas Midstream
+MSCI,Financial Services,Financial Data & Stock Exchanges
+MSI,Technology,Communication Equipment
+MSTR,Technology,Software - Application
+MU,Technology,Semiconductors
+NDAQ,Financial Services,Financial Data & Stock Exchanges
+NKE,Consumer Cyclical,Footwear & Accessories
+NOC,Industrials,Aerospace & Defense
+O,Real Estate,REIT - Retail
+ORCL,Technology,Software - Infrastructure
+PEG,Utilities,Utilities - Regulated Electric
+PEP,Consumer Defensive,Beverages - Non-Alcoholic
+PH,Industrials,Specialty Industrial Machinery
+PSA,Real Estate,REIT - Industrial
+PSX,Energy,Oil & Gas Refining & Marketing
+PWR,Industrials,Engineering & Construction
+PYPL,Financial Services,Credit Services
+RCL,Consumer Cyclical,Travel Services
+ROST,Consumer Cyclical,Apparel Retail
+SBUX,Consumer Cyclical,Restaurants
+SCCO,Basic Materials,Copper
+SHW,Basic Materials,Specialty Chemicals
+SNPS,Technology,Software - Infrastructure
+SYK,Healthcare,Medical Devices
+TDY,Technology,Scientific & Technical Instruments
+TEL,Technology,Electronic Components
+TER,Technology,Semiconductor Equipment & Materials
+TJX,Consumer Cyclical,Apparel Retail
+TPR,Consumer Cyclical,Luxury Goods
+TRGP,Energy,Oil & Gas Midstream
+TXN,Technology,Semiconductors
+UAL,Industrials,Airlines
+UI,Technology,Communication Equipment
+UPS,Industrials,Integrated Freight & Logistics
+URI,Industrials,Rental & Leasing Services
+VLO,Energy,Oil & Gas Refining & Marketing
+VMC,Basic Materials,Building Materials
+WAT,Healthcare,Diagnostics & Research
+WCN,Industrials,Waste Management
+WELL,Real Estate,REIT - Healthcare Facilities
+WM,Industrials,Waste Management
+WMB,Energy,Oil & Gas Midstream
+XYL,Industrials,Specialty Industrial Machinery
+YUM,Consumer Cyclical,Restaurants
